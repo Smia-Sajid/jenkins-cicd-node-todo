@@ -1,0 +1,13 @@
+# Project 1 — run the whole website with one command.
+#   docker compose up --build
+# App on http://localhost:8000, health at /health
+services:
+  app:
+    build: .
+    image: node-todo-app
+    container_name: node-todo-app
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+    restart: unless-stopped

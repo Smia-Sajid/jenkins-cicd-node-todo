@@ -1,0 +1,1 @@
+{"description":"Todo app for the Jenkins CI/CD with GitHub Integration resume project","engines":{"node":">=18"},"license":"MIT","main":"app.js","name":"node-todo-app","scripts":{"start":"node app.js","test":"node test_app.js"},"version":"1.0.0"}
